@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Furniture Store SQL Analyst Agent
 
 A self-correcting SQL agent that lets a furniture store owner interrogate their own
@@ -229,3 +230,7 @@ Things I would add next:
   one place rather than in the prompt.
 - Caching of question and SQL pairs that were confirmed correct, to cut latency and cost
   on repeat questions.
+=======
+# furniture-agent
+AI agent for Furniture shop
+>>>>>>> 6672a9e4562ca0d8c83717ce4860bb6c10e18d45
